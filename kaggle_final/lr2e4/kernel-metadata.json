@@ -1,0 +1,23 @@
+{
+  "id": "tommydatlc/n20-final-lr2e4-s0",
+  "title": "N20 final lr2e4 s0",
+  "code_file": "lr2e4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "zaraks/pascal-voc-2007"
+  ],
+  "kernel_sources": [
+    "tommydatlc/n20-locateanything-vision-voc2007-1000ep"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

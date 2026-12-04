@@ -1,0 +1,26 @@
+{
+  "id": "tommydatlc/n20-final-chosen-s1-test",
+  "title": "N20 final chosen s1 test",
+  "code_file": "final.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "zaraks/pascal-voc-2007"
+  ],
+  "kernel_sources": [
+    "tommydatlc/n20-locateanything-vision-voc2007-1000ep",
+    "tommydatlc/n20-final-l2-s0-wd-1e-2",
+    "tommydatlc/n20-final-base-s1",
+    "tommydatlc/n20-locateanything-ep800-voc2007"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,15 @@
+{
+  "run": "l2_s0",
+  "train_s": 2072.28,
+  "best_val_f1_50": 0.2755,
+  "args": {
+    "seed": 0,
+    "epochs": 400,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "weight_decay": 0.01,
+    "schedule": "cosine",
+    "batch_size": 32,
+    "dropout": 0.1
+  }
+}

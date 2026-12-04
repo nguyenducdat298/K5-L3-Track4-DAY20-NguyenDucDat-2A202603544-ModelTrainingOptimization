@@ -1,0 +1,12 @@
+=== Starting ep8000_s0 (resume=base_s0_best.pt, epochs=8000, lr0=0.0002, wd=0.0001, max_h=10.5) ===
+[RESUME] Loaded weights from /kaggle/input/notebooks/tommydatlc/n20-locateanything-vision-voc2007-1000ep/cache/base_s0_best.pt
+[ep8000_s0] Ep 0001/8000 loss=0.8709 lr=0.000200 | val F1@0.5=0.3236 (P=0.253, R=0.450, mIoU=0.697)
+[ep8000_s0] Ep 0200/8000 loss=0.7743 lr=0.000200 | val F1@0.5=0.3932 (P=0.312, R=0.531, mIoU=0.701)
+[ep8000_s0] Ep 0400/8000 loss=0.6147 lr=0.000199 | val F1@0.5=0.4657 (P=0.405, R=0.548, mIoU=0.708)
+[ep8000_s0] Ep 0600/8000 loss=0.5057 lr=0.000197 | val F1@0.5=0.4670 (P=0.425, R=0.517, mIoU=0.707)
+[ep8000_s0] Ep 0800/8000 loss=0.4364 lr=0.000195 | val F1@0.5=0.5254 (P=0.531, R=0.520, mIoU=0.712)
+[ep8000_s0] Ep 1000/8000 loss=0.3640 lr=0.000192 | val F1@0.5=0.5088 (P=0.552, R=0.472, mIoU=0.698)
+[ep8000_s0] Ep 1200/8000 loss=0.3121 lr=0.000189 | val F1@0.5=0.5076 (P=0.602, R=0.439, mIoU=0.712)
+[ep8000_s0] Ep 1400/8000 loss=0.3024 lr=0.000185 | val F1@0.5=0.5275 (P=0.556, R=0.502, mIoU=0.704)
+[ep8000_s0] Ep 1600/8000 loss=0.2713 lr=0.000181 | val F1@0.5=0.5222 (P=0.578, R=0.476, mIoU=0.708)
+[ep8000_s0] Ep 1800/8000 loss=0.2445 lr=0.000176 | val F1@0.5=0.5164 (P=0.558, R=0.480, mIoU=0.704)

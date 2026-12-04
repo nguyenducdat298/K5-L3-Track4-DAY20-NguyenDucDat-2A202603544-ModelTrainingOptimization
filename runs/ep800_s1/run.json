@@ -1,0 +1,15 @@
+{
+  "run": "ep800_s1",
+  "train_s": 4103.34,
+  "best_val_f1_50": 0.415,
+  "args": {
+    "seed": 1,
+    "epochs": 800,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "weight_decay": 0.0001,
+    "schedule": "cosine",
+    "batch_size": 32,
+    "dropout": 0.1
+  }
+}
