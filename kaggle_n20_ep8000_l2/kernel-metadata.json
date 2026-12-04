@@ -1,0 +1,23 @@
+{
+  "id": "tommydatlc/n20-locateanything-ep8000-l2-voc2007",
+  "title": "N20 LocateAnything Ep8000 L2 VOC2007",
+  "code_file": "ep8000_l2_s0_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "zaraks/pascal-voc-2007"
+  ],
+  "kernel_sources": [
+    "tommydatlc/n20-locateanything-vision-voc2007-1000ep"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

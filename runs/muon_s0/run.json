@@ -1,0 +1,16 @@
+{
+  "run": "muon_s0",
+  "train_s": 2563.55,
+  "best_val_f1_50": 0.0621,
+  "args": {
+    "seed": 0,
+    "epochs": 400,
+    "optimizer": "Muon+AuxAdamW",
+    "muon_lr": 0.01,
+    "lr0": 0.0005,
+    "weight_decay": 0.0001,
+    "schedule": "cosine",
+    "batch_size": 32,
+    "dropout": 0.1
+  }
+}

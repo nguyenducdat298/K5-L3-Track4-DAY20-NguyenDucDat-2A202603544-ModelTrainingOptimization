@@ -1,0 +1,21 @@
+{
+  "id": "tommydatlc/n20-locateanything-vision-voc2007-1000ep",
+  "title": "N20 LocateAnything-Vision VOC2007 (1000ep)",
+  "code_file": "n20_locateanything_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "zaraks/pascal-voc-2007"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
